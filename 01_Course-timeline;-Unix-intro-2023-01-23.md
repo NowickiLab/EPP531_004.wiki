@@ -5,6 +5,8 @@
 [UBUNTU setup.txt](https://github.com/NowickiLab/EPP531_004/files/10461111/UBUNTU.setup.txt)
 
 [UBUNTU_commands.txt](https://github.com/NowickiLab/EPP531_004/files/10459086/UBUNTU_commands.txt)
+
+
 https://kinsta.com/blog/linux-commands/
 
 
