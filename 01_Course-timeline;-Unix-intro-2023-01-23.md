@@ -6,4 +6,6 @@
 
 [UBUNTU_commands.txt](https://github.com/NowickiLab/EPP531_004/files/10459086/UBUNTU_commands.txt)
 https://kinsta.com/blog/linux-commands/
+
+
 [Lecture 01 2023-01-23.pptx](https://github.com/NowickiLab/EPP531_004/files/10482802/Lecture.01.2023-01-23.pptx)
