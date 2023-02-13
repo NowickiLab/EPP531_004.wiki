@@ -15,3 +15,6 @@ https://training.galaxyproject.org/training-material/topics/variant-analysis/tut
 ![image](https://user-images.githubusercontent.com/61125735/218513417-310754f5-77e2-430a-a646-2528a3b5bd7e.png)
 
 https://usegalaxy.org/published/history?id=269ebb9012c4e233
+
+[CODE for mtPcub SNP.txt](https://github.com/NowickiLab/EPP531_004/files/10725974/CODE.for.mtPcub.SNP.txt)
+
