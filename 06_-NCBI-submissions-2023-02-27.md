@@ -7,6 +7,7 @@
 * annotation 
 
 https://www.ncbi.nlm.nih.gov/genbank/table2asn/
+
 https://www.ncbi.nlm.nih.gov/genbank/tbl2asn2/
 
 My mt sequence blasted against the reference - corresponding region from the assembled mt genome:
