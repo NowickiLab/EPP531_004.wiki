@@ -2,3 +2,52 @@
 * BWA - [https://bio-bwa.sourceforge.net/](https://bio-bwa.sourceforge.net/)
 * Samtools - [https://samtools.sourceforge.net/](https://samtools.sourceforge.net/)
 * BCftools - [https://samtools.github.io/bcftools/bcftools.html](https://samtools.github.io/bcftools/bcftools.html)
+* Trimmomatic - [http://www.usadellab.org/cms/?page=trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+
+# Step 1: Fetch Input files from NCBI
+```
+mkdir 1_raw_data
+cd 1_raw_data
+spack load sratoolkit
+fasterq-dump --split-files SRR13015848
+cd ..
+```
+
+# Step 2: Quality Assessment
+```
+mkdir 2_fastqc_raw_data 
+cd 2_fastqc_raw_data
+spack load fastqc
+mkdir results
+fastqc -t 6 -o results ../1_raw_data/SRR13015848*.fastq
+spack load py-multiqc
+multiqc .
+cd ..
+```
+# Step 3: Trimming Raw Data
+```
+mkdir 3_Trim_Data 
+cd 3_Trim_Data
+
+trimmomatic PE ../1_raw_data/SRR13015848_1.fastq ../1_raw_data/SRR13015848_2.fastq \
+            SRR13015848_1.trim.fastq SRR13015848_1un.trim.fastq \
+            SRR13015848_2.trim.fastq SRR13015848_2un.trim.fastq \
+            SLIDINGWINDOW:4:20 MINLEN:25 ILLUMINACLIP:NexteraPE-PE.fa:2:40:15
+cd ..
+```
+
+# Step 4
+```
+mkdir 4_Mapping
+cd 4_Mapping
+spack load bwa
+```
+Index the Cucumber genome
+```
+bwa index ChineseLong_genome_v3.fa
+```
+Mapping Reads
+```
+bwa mem -t 5 ChineseLong_genome_v3.fa SRR13015848_1.trim.fastq SRR13015848_2.trim.fastq > SRR13015848.sam
+```
+
