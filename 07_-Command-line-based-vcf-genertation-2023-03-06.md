@@ -17,6 +17,7 @@ cd ..
 ```
 
 # Step 2: Quality Assessment
+Analyze quality of your input sequences and adapter content
 ```
 mkdir 2_fastqc_raw_data 
 cd 2_fastqc_raw_data
@@ -31,6 +32,7 @@ multiqc .
 cd ..
 ```
 # Step 3: Trimming Raw Data
+Trimming can be done with Skewer as well. Here, we use trimmomatic.
 ```
 mkdir 3_Trim_Data 
 cd 3_Trim_Data
@@ -42,7 +44,7 @@ trimmomatic PE ../1_raw_data/SRR13015848_1.fastq ../1_raw_data/SRR13015848_2.fas
 cd ..
 ```
 
-# Step 4
+# Step 4: Reference Based Mapping
 ```
 mkdir 4_Mapping
 cd 4_Mapping
