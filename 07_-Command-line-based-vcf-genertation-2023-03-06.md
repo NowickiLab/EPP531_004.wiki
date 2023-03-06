@@ -106,7 +106,7 @@ cd 7_VCF
 
 bcftools call -O b -vc ../6_BCF/SRR13015848_sorted.bam.raw.bcf > SRR13015848_sorted.bam.var.bcf
 
-bcftools view SRR13015848_sorted.bam.var.bcf | vcfutils.pl varFilter | SRR13015848_sorted.bam.final.vcf
+bcftools view SRR13015848_sorted.bam.var.bcf | vcfutils.pl varFilter > SRR13015848_sorted.bam.final.vcf
 ```
 Generated Downstream VCF file can be used for any downstream analysis.
 
@@ -114,4 +114,5 @@ Generated Downstream VCF file can be used for any downstream analysis.
 * VCFtools - [https://www.ddocent.com/filtering/](https://www.ddocent.com/filtering/)
 * PGD Spider - [http://www.cmpg.unibe.ch/software/PGDSpider/](http://www.cmpg.unibe.ch/software/PGDSpider/)
 * Downstream Analysis - [VCF analysis in R](https://grunwaldlab.github.io/Population_Genetics_in_R/gbs_analysis.html)
+* Automate Variant Calling: [Datacarpentery](https://datacarpentry.org/wrangling-genomics/05-automation/)
 
