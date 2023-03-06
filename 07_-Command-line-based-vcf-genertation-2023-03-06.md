@@ -76,5 +76,20 @@ cd ..
 ```
 mkdir 6_BCF
 cd 6_BCF
-bcftools mpileup -O b -f ChineseLong_genome_v3.fa  ../5_SAM_2_BAM/SRR13015848_sorted.bam > SRR13015848_sorted.bam.raw.bcf
+
+samtools mpileup -g -f ChineseLong_genome_v3.fa  ../5_SAM_2_BAM/SRR13015848_sorted.bam > SRR13015848_sorted.bam.raw.bcf
+
+cd ..
 ```
+
+# Step 7: Generate VCF file
+```
+mkdir 7_VCF
+cd 7_VCF
+
+bcftools call -O b -vc ../6_BCF/SRR13015848_sorted.bam.raw.bcf > SRR13015848_sorted.bam.var.bcf
+
+bcftools view SRR13015848_sorted.bam.var.bcf | vcfutils.pl varFilter | SRR13015848_sorted.bam.final.vcf
+```
+Generated Downstream VCF file can be used for any downstream analysis.
+
