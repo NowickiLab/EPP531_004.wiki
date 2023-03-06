@@ -93,3 +93,8 @@ bcftools view SRR13015848_sorted.bam.var.bcf | vcfutils.pl varFilter | SRR130158
 ```
 Generated Downstream VCF file can be used for any downstream analysis.
 
+# Other Resources
+* VCFtools - [https://www.ddocent.com/filtering/](https://www.ddocent.com/filtering/)
+* PGD Spider - [http://www.cmpg.unibe.ch/software/PGDSpider/](http://www.cmpg.unibe.ch/software/PGDSpider/)
+* Downstream Analysis - [VCF analysis in R](https://grunwaldlab.github.io/Population_Genetics_in_R/gbs_analysis.html)
+
