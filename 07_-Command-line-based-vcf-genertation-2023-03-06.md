@@ -5,6 +5,7 @@
 * Trimmomatic - [http://www.usadellab.org/cms/?page=trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
 
 # Step 1: Fetch Input files from NCBI
+Download SRR files from NCBI
 ```
 mkdir 1_raw_data
 cd 1_raw_data
