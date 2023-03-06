@@ -75,7 +75,7 @@ samtools index SRR13015848_sorted.bam
 
 ## Generate stats on the bam file -
 ```
-samtools flagstat SRR7774156_sorted.bam > SRR7774156_sorted.stats
+samtools flagstat SRR13015848_sorted.bam > SRR13015848_sorted.stats
 ```
 What % of reads are mapped in your sample?
 
