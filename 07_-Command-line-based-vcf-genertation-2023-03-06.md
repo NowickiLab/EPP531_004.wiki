@@ -71,3 +71,10 @@ samtools index SRR13015848_sorted.bam
 
 cd ..
 ```
+
+# Step 6: Generate Variant Likelihood
+```
+mkdir 6_BCF
+cd 6_BCF
+bcftools mpileup -O b -f ChineseLong_genome_v3.fa  ../5_SAM_2_BAM/SRR13015848_sorted.bam > SRR13015848_sorted.bam.raw.bcf
+```
