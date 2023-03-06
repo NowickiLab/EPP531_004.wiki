@@ -32,7 +32,7 @@ multiqc .
 cd ..
 ```
 # Step 3: Trimming Raw Data
-Trimming can be done with Skewer as well. Here, we use trimmomatic.
+Trimming can be done with [Skewer](https://github.com/relipmoc/skewer) as well. Here, we use trimmomatic.
 ```
 mkdir 3_Trim_Data 
 cd 3_Trim_Data
