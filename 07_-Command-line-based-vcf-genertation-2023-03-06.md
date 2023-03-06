@@ -53,6 +53,20 @@ bwa index ChineseLong_genome_v3.fa
 ```
 Mapping Reads
 ```
-bwa mem -t 5 ChineseLong_genome_v3.fa SRR13015848_1.trim.fastq SRR13015848_2.trim.fastq > SRR13015848.sam
+bwa mem -t 5 ChineseLong_genome_v3.fa ../3_Trim_Data/SRR13015848_1.trim.fastq ../3_Trim_Data/SRR13015848_2.trim.fastq > SRR13015848.sam
+
+cd ..
 ```
 
+# Step 5: Convert SAM to BAM
+```
+mkdir 5_SAM_2_BAM
+cd 5_SAM_2_BAM
+
+spack load /r67soln
+samtools view -S -b SRR13015848.sam > SRR13015848.bam
+samtools sort -o SRR13015848_sorted.bam SRR13015848.bam
+samtools index SRR13015848_sorted.bam
+
+cd ..
+```
