@@ -71,6 +71,20 @@ spack load /r67soln
 samtools view -S -b SRR13015848.sam > SRR13015848.bam
 samtools sort -o SRR13015848_sorted.bam SRR13015848.bam
 samtools index SRR13015848_sorted.bam
+```
+
+## Generate stats on the bam file -
+```
+samtools flagstat SRR7774156_sorted.bam > SRR7774156_sorted.stats
+```
+What % of reads are mapped in your sample?
+
+So,
+```
+spack load bc%gcc@8.4.1
+# number of reads in pair1 and pair2 files
+echo $(cat <trimmed_pair1.fastq> | wc -l)/2 | bc
+# divide this number with the number provided by flagstat, that will be your % mapped reads
 
 cd ..
 ```
