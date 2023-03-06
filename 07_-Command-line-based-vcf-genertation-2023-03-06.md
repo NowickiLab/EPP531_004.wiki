@@ -8,8 +8,10 @@
 ```
 mkdir 1_raw_data
 cd 1_raw_data
+
 spack load sratoolkit
 fasterq-dump --split-files SRR13015848
+
 cd ..
 ```
 
@@ -17,11 +19,14 @@ cd ..
 ```
 mkdir 2_fastqc_raw_data 
 cd 2_fastqc_raw_data
+
 spack load fastqc
 mkdir results
 fastqc -t 6 -o results ../1_raw_data/SRR13015848*.fastq
+
 spack load py-multiqc
 multiqc .
+
 cd ..
 ```
 # Step 3: Trimming Raw Data
