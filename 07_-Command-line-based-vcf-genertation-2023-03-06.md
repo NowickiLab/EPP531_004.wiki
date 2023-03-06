@@ -64,6 +64,7 @@ mkdir 5_SAM_2_BAM
 cd 5_SAM_2_BAM
 
 spack load /r67soln
+
 samtools view -S -b SRR13015848.sam > SRR13015848.bam
 samtools sort -o SRR13015848_sorted.bam SRR13015848.bam
 samtools index SRR13015848_sorted.bam
