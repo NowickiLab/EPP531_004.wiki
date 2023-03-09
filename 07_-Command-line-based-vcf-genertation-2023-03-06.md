@@ -1,3 +1,4 @@
+# [Slides From Class](https://drive.google.com/file/d/1P7lEV7Uq2Kfi2v4uxkyGsFaV-yfdXAno/view?usp=share_link)
 # Softwares Needed
 * BWA - [https://bio-bwa.sourceforge.net/](https://bio-bwa.sourceforge.net/)
 * Samtools - [https://samtools.sourceforge.net/](https://samtools.sourceforge.net/)
